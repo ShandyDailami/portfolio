@@ -99,14 +99,14 @@ export default function ProjectDetail() {
             <h2 className="text-xl font-black mb-4 flex items-center gap-2">
               👥 Team & Collaborators
             </h2>
-            <div className="flex flex-wrap gap-4 w-full">
+            <div className="flex flex-wrap gap-4">
               {project.team.map((member, idx) => (
                 <a
                   key={idx}
                   href={member.linkedin}
                   target="_blank"
                   rel="noreferrer"
-                  className="flex w-full items-center gap-2 bg-white px-4 py-2 rounded-sm border-2 border-black shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] hover:bg-[#5CE1E6] hover:translate-x-[1px] hover:translate-y-[1px] transition-all font-bold text-sm"
+                  className="flex lg:w-auto md:w-auto w-full items-center gap-2 bg-white px-4 py-2 rounded-sm border-2 border-black shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] hover:bg-[#5CE1E6] hover:translate-x-[1px] hover:translate-y-[1px] transition-all font-bold text-sm"
                 >
                   <Icon icon="skill-icons:linkedin" className="text-lg" />
                   <span>{member.name}</span>

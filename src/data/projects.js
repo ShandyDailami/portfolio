@@ -7,7 +7,7 @@ export const projectsData = [
     id: "si-pijar",
     title: "Si-Pijar (Command Center FT)",
     subtitle: "Network Device & Infrastructure Inventory Management System",
-    description: "Centralized network device inventory system for FT ULM featuring an interactive Leaflet.js map, bulk Excel import, automated PDF reports, and validated through 292 Black-box test cases (CSAT 8.5/10).",
+    description: "Centralized network device inventory system for FT ULM featuring an interactive Leaflet.js map, bulk Excel import, automated PDF reports, and validated through 292 Black-box test cases.",
     image: siPijar,
     role: "Full-Stack Developer (Internship)",
     timeline: "3 Months",
@@ -28,9 +28,9 @@ export const projectsData = [
       { name: "Leaflet.js", icon: "logos:leaflet", bg: "#199900", text: "white" },
       { name: "MySQL", icon: "skill-icons:mysql-light", bg: "#00758F", text: "white" }
     ],
-    overview: "Si-Pijar was developed to revolutionize how the Command Center at FT ULM manages its growing network infrastructure. By centralizing hundreds of network hardware assets into a single interactive web portal, the system eliminates traditional, error-prone manual physical logging.",
+    overview: "Si-Pijar was developed to revolutionize how the Command Center at FT ULM manages its growing network infrastructure. By centralizing network hardware assets into a single interactive web portal, the system eliminates traditional, error-prone manual physical logging.",
     problem: "Previously, physical network device recording relied on manual spreadsheets and paper logs, causing frequent data duplication, misplaced asset records, and slow response times when troubleshooting floor-specific hardware outages.",
-    solution: "I architected and deployed a web application featuring an interactive digital floor map using Leaflet.js to pinpoint physical device locations in real-time. Additionally, I built automated Excel bulk import and PDF audit reporting features to accelerate year-end inventory audits.",
+    solution: "We architected and deployed a web application featuring an interactive digital floor map using Leaflet.js to pinpoint physical device locations in real-time. Additionally, I built automated Excel bulk import and PDF audit reporting features to accelerate year-end inventory audits.",
     keyFeatures: [
       {
         title: "Interactive Floor Mapping",
