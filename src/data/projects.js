@@ -95,7 +95,7 @@ export const projectsData = [
   {
     id: "notes-api",
     title: "Notes API Service",
-    subtitle: "Defensive RESTful API Architecture with Django",
+    subtitle: "RESTful API Architecture with Django",
     description: "Structured RESTful API for note management built with Django, featuring strict input validation, standardized error handling, and end-to-end endpoint testing via Postman.",
     image: notesAPP,
     role: "Backend Engineer",
