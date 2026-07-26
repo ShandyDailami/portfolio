@@ -5,9 +5,9 @@ import notesAPP from "../assets/notes_app.png";
 export const projectsData = [
   {
     id: "si-pijar",
-    title: "Si-Pijar (Command Center FT)",
+    title: "Si-Pijar (Command Center Engineering Faculty)",
     subtitle: "Network Device & Infrastructure Inventory Management System",
-    description: "Centralized network device inventory system for FT ULM featuring an interactive Leaflet.js map, bulk Excel import, automated PDF reports, and validated through 292 Black-box test cases.",
+    description: "Centralized network device inventory system for Engineering Faculty Universitas Lambung Mangkurat featuring an interactive Leaflet.js map, bulk Excel import, automated PDF reports, and validated through 292 Black-box test cases.",
     image: siPijar,
     role: "Full-Stack Developer (Internship)",
     timeline: "3 Months",

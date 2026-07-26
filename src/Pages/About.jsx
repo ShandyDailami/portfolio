@@ -3,7 +3,7 @@ import { useGSAP } from '@gsap/react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { Icon } from '@iconify/react';
-import img from "../assets/shandy.png";
+import img from "../assets/foto2.jpeg";
 
 gsap.registerPlugin(ScrollTrigger);
 

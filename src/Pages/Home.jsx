@@ -3,6 +3,7 @@ import { useGSAP } from '@gsap/react';
 import { useLenis } from 'lenis/react';
 import gsap from 'gsap';
 import img from "../assets/shandy.png";
+import foto from "../assets/foto.jpeg";
 
 export default function Home() {
   const containerRef = useRef(null);
@@ -84,7 +85,7 @@ export default function Home() {
 
           <div className="home-anim-card relative bg-[#FFDE59] border-2 border-black p-4 rounded-md shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] w-full max-w-md">
             <img
-              src={img}
+              src={foto}
               alt="Shandy"
               className="w-full h-auto object-cover rounded-sm border border-black bg-white/20"
             />
