@@ -124,6 +124,6 @@ export const projectsData = [
       }
     ],
     liveUrl: "#",
-    codeUrl: "#"
+    codeUrl: "https://github.com/ShandyDailami/notes-app"
   }
 ];

@@ -29,7 +29,6 @@ export default function ProjectDetail() {
 
   return (
     <article className="min-h-screen bg-[#fffde8] py-16 px-6 md:px-16 lg:px-24">
-      {/* Back Button */}
       <div className="max-w-5xl mx-auto mb-8">
         <Link
           to="/"
@@ -41,7 +40,6 @@ export default function ProjectDetail() {
 
       <div className="max-w-5xl mx-auto flex flex-col gap-10">
 
-        {/* Header Section */}
         <div>
           <div className="flex flex-wrap gap-2 mb-4">
             {project.tags.map((tag, idx) => (
@@ -64,7 +62,6 @@ export default function ProjectDetail() {
           </p>
         </div>
 
-        {/* Hero Image */}
         <div className="rounded-lg border-2 border-black overflow-hidden shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] bg-white aspect-video">
           <img
             src={project.image}
@@ -73,7 +70,6 @@ export default function ProjectDetail() {
           />
         </div>
 
-        {/* Project Meta Info (Role, Timeline, Action) */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 bg-[#FFDE59] p-6 rounded-lg border-2 border-black shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] font-bold text-black">
           <div>
             <span className="block text-xs uppercase tracking-wider text-gray-800">Role</span>
@@ -84,12 +80,12 @@ export default function ProjectDetail() {
             <p className="text-base mt-1">{project.timeline}</p>
           </div>
           <div className="flex items-center gap-3 pt-2 sm:pt-0">
-            <a
+            {/* <a
               href={project.liveUrl}
               className="flex-1 text-center font-bold text-xs py-2 bg-black text-white border-2 border-black rounded-sm shadow-[2px_2px_0px_0px_rgba(255,255,255,1)] hover:bg-[#5CE1E6] hover:text-black transition-all"
             >
               Live Demo
-            </a>
+            </a> */}
             <a
               href={project.codeUrl}
               className="flex-1 text-center font-bold text-xs py-2 bg-white text-black border-2 border-black rounded-sm shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] hover:bg-[#FF5757] hover:text-white transition-all"
@@ -98,20 +94,19 @@ export default function ProjectDetail() {
             </a>
           </div>
         </div>
-        {/* TEAM / COLLABORATORS SECTION */}
         {project.team && project.team.length > 0 && (
           <section className="bg-[#FFDE59] p-6 rounded-lg border-2 border-black shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] text-black">
             <h2 className="text-xl font-black mb-4 flex items-center gap-2">
               👥 Team & Collaborators
             </h2>
-            <div className="flex flex-wrap gap-4">
+            <div className="flex flex-wrap gap-4 w-full">
               {project.team.map((member, idx) => (
                 <a
                   key={idx}
                   href={member.linkedin}
                   target="_blank"
                   rel="noreferrer"
-                  className="flex items-center gap-2 bg-white px-4 py-2 rounded-sm border-2 border-black shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] hover:bg-[#5CE1E6] hover:translate-x-[1px] hover:translate-y-[1px] transition-all font-bold text-sm"
+                  className="flex w-full items-center gap-2 bg-white px-4 py-2 rounded-sm border-2 border-black shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] hover:bg-[#5CE1E6] hover:translate-x-[1px] hover:translate-y-[1px] transition-all font-bold text-sm"
                 >
                   <Icon icon="skill-icons:linkedin" className="text-lg" />
                   <span>{member.name}</span>
@@ -123,8 +118,6 @@ export default function ProjectDetail() {
             </div>
           </section>
         )}
-
-        {/* 1. PROJECT OVERVIEW */}
         <section className="bg-white p-8 rounded-lg border-2 border-black shadow-[6px_6px_0px_0px_rgba(0,0,0,1)]">
           <h2 className="text-2xl font-black mb-3 text-black flex items-center gap-2">
             <span className="bg-[#5CE1E6] px-2 py-0.5 border border-black text-sm">01</span> Project Overview
@@ -134,9 +127,7 @@ export default function ProjectDetail() {
           </p>
         </section>
 
-        {/* 2. THE PROBLEM & 3. THE SOLUTION GRID */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-          {/* Problem */}
           <section className="bg-[#FF5757] text-white p-8 rounded-lg border-2 border-black shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] flex flex-col justify-between">
             <div>
               <h2 className="text-2xl font-black mb-3 text-white flex items-center gap-2">
@@ -148,7 +139,6 @@ export default function ProjectDetail() {
             </div>
           </section>
 
-          {/* Solution */}
           <section className="bg-[#5CE1E6] text-black p-8 rounded-lg border-2 border-black shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] flex flex-col justify-between">
             <div>
               <h2 className="text-2xl font-black mb-3 text-black flex items-center gap-2">
@@ -161,7 +151,6 @@ export default function ProjectDetail() {
           </section>
         </div>
 
-        {/* 4. KEY FEATURES */}
         <section className="bg-white p-8 rounded-lg border-2 border-black shadow-[6px_6px_0px_0px_rgba(0,0,0,1)]">
           <h2 className="text-2xl font-black mb-6 text-black flex items-center gap-2">
             <span className="bg-[#FFDE59] px-2 py-0.5 border border-black text-sm">04</span> Key Features
