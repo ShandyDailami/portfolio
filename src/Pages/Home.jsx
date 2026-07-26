@@ -41,7 +41,9 @@ export default function Home() {
     <section
       id="home"
       ref={containerRef}
-      className="min-h-screen lg:h-dvh px-6 md:px-16 lg:px-24 py-12 flex items-center bg-[#fffde8] overflow-hidden"
+      /* TAMBAHAN: pt-28 (padding top untuk mobile) agar tidak tertutup header, 
+         serta pb-16 agar floating badge di bawah foto tidak terpotong */
+      className="min-h-screen lg:h-dvh px-6 md:px-16 lg:px-24 pt-28 sm:pt-32 pb-16 lg:py-12 flex items-center bg-[#fffde8] overflow-hidden"
     >
       <div className="w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
 
